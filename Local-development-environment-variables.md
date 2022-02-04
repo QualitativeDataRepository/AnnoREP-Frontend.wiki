@@ -7,4 +7,4 @@ Create a file `.env.local` in the root directory of the project with the followi
 - HYPOTHESIS_SERVER_URL=https://api.hypothes.is
 - ARCORE_SERVER_URL=http://172.30.8.231:11111
 - HYPOTHESIS_ATI_STAGING_GROUP_ID=AKxYR7nd
-- ADMIN_HYPOTHESIS_API_TOKEN=`<admin-qdr-api-token>`
+- ADMIN_HYPOTHESIS_API_TOKEN=`<admin-hypothesis-api-token>` (The Hypothesis API token for the QDR author)
