@@ -1,3 +1,4 @@
+### Local Development
 Create a file `.env.local` in the root directory of the project with the following environment variables:
 
 - NEXTAUTH_URL=http://localhost:3000
