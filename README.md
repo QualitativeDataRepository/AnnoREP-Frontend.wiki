@@ -30,6 +30,7 @@
     - AppDesc
     - AppGuide
     - HomePageTitle: A title component for the landing page, includes to a button to create a new ATI project
+    - Layout: General page container
   - error: Generic error component
 - hooks: Useful ReactJS hooks
 - pages
