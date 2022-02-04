@@ -52,7 +52,7 @@
   - _app.tsx: Next.js App Container
   - _error.tsx: Next.js Error Container
   - 404.tsx: The 404 error page
-  - index.tsx: The landing page
+  - index.tsx: The landing page of the app
 - public
   - assets: Image files for the app guide page
 - stories: Storybook stories
