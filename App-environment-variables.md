@@ -17,8 +17,8 @@ Create a file `.env.local` in the root directory of the project with the followi
 - DATAVERSE_SITE_URL=https://dev-aws.qdr.org
 - HYPOTHESIS_SERVER_URL=https://api.hypothes.is
 - ARCORE_SERVER_URL=http://172.30.8.231:11111
-- HYPOTHESIS_ATI_STAGING_GROUP_ID=AKxYR7nd
-- ADMIN_HYPOTHESIS_API_TOKEN=`<admin-hypothesis-api-token>`
+- HYPOTHESIS_ATI_STAGING_GROUP_ID=`<hypothesis-group-id>` (Create your own Hypothes.is group, and find the id) 
+- ADMIN_HYPOTHESIS_API_TOKEN=`<admin-hypothesis-api-token>` (Use your own API token)
 
 ### Production Deployment
 
