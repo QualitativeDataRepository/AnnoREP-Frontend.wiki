@@ -23,8 +23,6 @@
   - auth: All components related login and logout
     - HypothesisLoginNotification: Component to notify user that they need to login in order to see their private annotations
     - LoginForm: Form to login to AnnoREP
-    - LoginLink: Link to the login page
-    - LogoutLink: Link to logout
   - components: General app components
     - AppBar
     - AppDesc
