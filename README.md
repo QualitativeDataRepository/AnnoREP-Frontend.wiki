@@ -11,6 +11,8 @@
 - .storybook: Storybook config files to preview and build a custom user interface explorer
 - constants: App constants
 - features
+  - analytics
+    - matomo integration
   - ati: Everything related to an ATI project
       - AtiExportAnnotations: Components for the export annotations page
       - AtiManuscript: Components for the manuscript page
