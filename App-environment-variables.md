@@ -7,6 +7,8 @@
 - ARCORE_SERVER_URL: The base URL of the ARCore API, with a port number.
 - HYPOTHESIS_ATI_STAGING_GROUP_ID: The id of the `ATI_STAGING` Hypothes.is group.
 - ADMIN_HYPOTHESIS_API_TOKEN: The Hypothesis API token for the QDR author.
+- NEXT_PUBLIC_MATOMO_URL: The Matomo URL
+- NEXT_PUBLIC_MATOMO_SITE_ID: The Matomo Site ID
 
 ### Local Development
 Create a file `.env.local` in the root directory of the project with the following environment variables:
@@ -19,6 +21,8 @@ Create a file `.env.local` in the root directory of the project with the followi
 - ARCORE_SERVER_URL=http://172.30.8.231:11111
 - HYPOTHESIS_ATI_STAGING_GROUP_ID=`<hypothesis-group-id>` (Create your own Hypothes.is group, and find the id of the group) 
 - ADMIN_HYPOTHESIS_API_TOKEN=`<admin-hypothesis-api-token>` (Use your own API token)
+- NEXT_PUBLIC_MATOMO_URL=https://analytics.qdr.syr.edu
+- NEXT_PUBLIC_MATOMO_SITE_ID=10
 
 ### Production Deployment
 
@@ -30,3 +34,5 @@ Create a file `.env.local` in the root directory of the project with the followi
 - ARCORE_SERVER_URL=`arcore-server-url`
 - HYPOTHESIS_ATI_STAGING_GROUP_ID=AKxYR7nd
 - ADMIN_HYPOTHESIS_API_TOKEN=`<admin-hypothesis-api-token>`
+- NEXT_PUBLIC_MATOMO_URL=https://analytics.qdr.syr.edu
+- NEXT_PUBLIC_MATOMO_SITE_ID=4
