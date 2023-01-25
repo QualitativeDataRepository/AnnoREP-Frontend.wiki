@@ -36,3 +36,6 @@ Create a file `.env.local` in the root directory of the project with the followi
 - ADMIN_HYPOTHESIS_API_TOKEN=`<admin-hypothesis-api-token>`
 - NEXT_PUBLIC_MATOMO_URL=https://analytics.qdr.syr.edu
 - NEXT_PUBLIC_MATOMO_SITE_ID=4
+
+### Notes on deploying with environment variables
+- All environment variables that starts `NEXT_PUBLIC` should be set prior to the build step in the deployment process. [Relevant line of code](https://github.com/QualitativeDataRepository/AnnoREP-Frontend/blob/main/Dockerfile#L17)
